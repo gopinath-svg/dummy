@@ -1,0 +1,9 @@
+.btns{
+    border: 1px solid black;
+    width: 800px;
+    height: 300px;
+    font-size: 90px;
+    text-align: center;
+    margin-top: 110px;
+    margin-left: 210px;
+}
